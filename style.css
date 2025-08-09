@@ -1,0 +1,475 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  color: white;
+  background-color: black;
+  font-family: Poppins;
+}
+
+h1 {
+  font-family: Six Caps;
+}
+
+#loader
+{
+  width: 20vw;
+  height: 12vh;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  background-color: white;
+}
+
+.cursor {
+  width: 3vw;
+  height: 3vw;
+  border-radius: 50%;
+  position: absolute;
+  transform: translate(-50%, -50%);
+  background-color: transparent;
+  border: 2px solid white;
+}
+
+#menubar
+{
+  width: 100%;
+  height: 100vh;
+  position: absolute;
+  z-index: 9;
+  background-color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  display: none;
+}
+
+#menubar #mainbox
+{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 8vw;
+}
+
+#menubar #mainbox .txt{
+  height: 8vw;
+  overflow: hidden;
+}
+
+#menubar #mainbox h1
+{
+  font-size: 8vw;
+  line-height: 8.5vw;
+  font-weight: 500;
+}
+
+#menubar #mainbox h5
+{
+  font-size: 1.2vw;
+  margin-top: 1vw;
+}
+
+#menubar .fifth
+{
+  height: 20vw;
+}
+
+.hoverdiv {
+  display: flex;
+  align-items: end;
+  gap: 3vw;
+  padding: 0.5vw;
+}
+
+.hoverdiv:hover {
+  cursor: pointer;
+}
+
+.hoverdiv .hovertext {
+  height: 1.3vw;
+  overflow: hidden;
+}
+
+#page1 {
+  width: 100%;
+  height: 100vh;
+  padding: 0vw 5vw;
+  opacity: 0;
+}
+
+#page1 #navbar {
+  width: 100%;
+  height: 15vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 999;
+  position: fixed;
+  padding-right: 10vw;
+}
+
+#page1 #navbar img {
+  height: 3.5vw;
+}
+
+#page1 #navbar .close
+{
+  position: absolute;
+  color: white;
+  top: 40.5%;
+  left: 88.2%;
+  font-size: 1.5vw;
+  display: none;
+  z-index: 9;
+}
+
+#page1 #mainbox {
+  width: 100%;
+  height: 85vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+#page1 #mainbox #upper {
+  width: 100%;
+  height: 65vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 11vw;
+}
+
+#page1 #mainbox #upper .title
+{
+  height: 23vw;
+  display: flex;
+  align-items: end;
+}
+
+#page1 #mainbox #upper .title .letter
+{
+  height: 24vw;
+  overflow: hidden;
+  display: flex;
+  align-items: end;
+}
+
+#page1 #mainbox #upper .title .letter h1
+{
+  transform-origin: bottom;
+  font-weight: 500;
+}
+
+#page1 #mainbox #upper .title h1 {
+  font-size: 20vw;
+  font-weight: 500;
+  line-height: 20vw;
+}
+
+#page1 #mainbox #upper h5 {
+  font-size: 1.2vw;
+  line-height: 1.2vw;
+  font-weight: 500;
+  text-align: center;
+  color: #6d6d6d;
+}
+
+#page1 #mainbox #lower {
+  height: 8vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 12vw;
+}
+
+#page1 #mainbox #lower .hoverdiv
+{
+  overflow: hidden;
+}
+
+.page {
+  width: 100%;
+  height: 100vh;
+  padding: 4vw 5vw;
+  margin-bottom: 2vw;
+}
+
+.page
+{
+  position: sticky;
+  top: 0%;
+} 
+
+.page .box {
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  padding: 0vw 8vw;
+  position: relative;
+  display: flex;
+  align-items: end;
+  padding: 3vw 8vw;
+  border: 4px solid white;
+}
+
+.page .box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.page .box .text {
+  width: 100%;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+}
+
+.page .box .text h5
+{
+  padding: 0.5vw 1.5vw;
+  border-radius: 50px;
+  background-color: rgba(255, 255, 255, 0.229);
+}
+
+.page .box .text h1
+{
+  font-size: 7vw;
+  line-height: 6.5vw;
+  font-weight: 500;
+}
+
+#page2 .box {
+  background-image: url(http://clapat.ro/themes/montoya/images/01hero.jpg);
+  background-size: cover;
+}
+
+#page3 .box {
+  background-image: url(http://clapat.ro/themes/montoya/images/02hero.jpg);
+  background-size: cover;
+}
+
+#page4 .box {
+  background-image: url(http://clapat.ro/themes/montoya/images/03hero.jpg);
+  background-size: cover;
+}
+
+#page5 .box {
+  background-image: url(http://clapat.ro/themes/montoya/images/04hero.jpg);
+  background-size: cover;
+}
+
+#page5 .box .text
+{
+  color: black;
+}
+
+#page6
+{
+  background-color: black;
+}
+
+#page6 .box {
+  background-image: url(http://clapat.ro/themes/montoya/images/05hero.jpg);
+  background-size: cover;
+}
+
+#page7
+{
+  width: 100%;
+  height: 180vh;
+  background-color: rgba(0, 0, 0, 0.482);
+  padding: 2vw 0vw;
+  position: relative;
+}
+
+#page7 #upper
+{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+#page7 .text h5,
+#page7 .text2 h5
+{
+  font-size: 1.2vw;
+  font-weight: 600;
+  color: rgba(128, 128, 128, 0.493);
+  text-align: center;
+}
+
+#page7 .button
+{
+  width: 10vw;
+  height: 3vw;
+  border: 2px solid white;
+  margin-top: 1vw;
+  border-radius: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 0.6vw;
+  overflow: hidden;
+}
+
+#page7 .button:hover
+{
+  cursor: pointer;
+}
+
+#page7 .button h5
+{
+  font-size: 1.2vw;
+  font-weight: 500;
+}
+
+#page7 #center
+{
+  margin-top: 8vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+#page7 #center .heading
+{
+  height: 8.5vw;
+}
+
+#page7 #center .heading h1
+{
+  font-size: 7.5vw;
+  font-weight: 500;
+  color: #4848488f;
+}
+
+#page7 #lower
+{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0vw 15vw;
+  margin-top: 8vw;
+}
+
+#page7 #lower .lower-div
+{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4vw;
+  overflow: hidden;
+}
+
+#page7 #lower .lower-div i
+{
+  font-size: 1.5vw;
+}
+
+#page7 #lower .lower-div h5
+{
+  font-size: 1.3vw;
+}
+
+#page7 #lower .lower-div h6
+{
+  font-size: 1.3vw;
+  font-weight: 500;
+  color: #6d6d6d;
+}
+
+#footer
+{
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 3vw 5vw;
+}
+
+#footer #mainbox{
+  width: 100%;
+  margin-top: 8vw;
+}
+
+#footer #mainbox h5
+{
+  font-size: 1.2vw;
+  line-height: 1.2vw;
+  font-weight: 500;
+  text-align: center;
+  color: #6d6d6d;
+}
+
+#footer #mainbox .text 
+{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+#footer #mainbox .text .letter h1
+{
+  font-size: 20vw;
+  font-weight: 500;
+  line-height: 20vw;
+  transform-origin: top;
+}
+
+#footer #footerr
+{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 1.3vw;
+}
+
+#footer #footerr #left
+{
+  height: 1.6vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+}
+
+#footer #footerr #left #first,
+#footer #footerr #left #second
+{
+  display: flex;
+  align-items: center;
+  gap: 1vw;
+}
+
+#footer #footerr #left #first:hover,
+#footer #footerr #left #second:hover,
+#footer #footerr #right:hover
+{
+  cursor: pointer;
+}
+
+#footer #footerr #right
+{
+  display: flex;
+  align-items: center;
+  gap: 1vw;
+}
